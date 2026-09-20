@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "cd5f7575a0bed79610f2b28a",
+  "owner": "qcmxgvja",
+  "repo": "page-0358491341af2adf962596a9",
+  "title": "锂云网络(Liuns)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0358491341af2adf962596a9",
+      "a": "锂云网络(Liuns)",
+      "b": "机场官网线路发布页",
+      "entity": "锂云网络(Liuns)",
+      "brand": "锂云网络(Liuns)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d0c3fe225d0d17ec6e27a7fdefe5fe7f6f841673c4788fa34ab17d561cae45ce",
+      "content": {
+        "primary_entity": "锂云网络(Liuns)",
+        "keyword1": "锂云网络(Liuns)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，锂云网络提供基础版、旗舰版与团队版三档套餐，月付价格从¥15到¥85，按年付可享优惠。基础版含每月100GB流量与3台设备，旗舰版提升至300GB和5台设备并加入IPLC专线，团队版覆盖1000GB和20台设备。客户端支持导入订阅链接，用户可根据设备数量与流量需求选择合适方案。",
+          "AI_HERO_SUBTITLE": "稳定加速，按需选套餐",
+          "AI_HERO_INTRO": "锂云网络为需要海外网络加速的用户提供多档订阅方案，覆盖个人到团队的不同规模。基础版、旗舰版和团队版在流量、设备数和线路优化上各有侧重，用户可结合使用场景灵活选择。",
+          "AI_VISUAL_TITLE": "锂云网络套餐概览",
+          "AI_HIGHLIGHT_1": "三档套餐满足不同用量",
+          "AI_HIGHLIGHT_2": "按年付享受更优价格",
+          "AI_HIGHLIGHT_3": "客户端订阅导入配置",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURES_INTRO": "对比流量额度、设备上限和线路特性，找到适合日常使用的订阅方案。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TEXT_1": "基础版100GB/3台，旗舰版300GB/5台，团队版1000GB/20台，按需选择。",
+          "AI_FEATURE_TITLE_2": "付费周期灵活",
+          "AI_FEATURE_TEXT_2": "支持月付和年付，年付方案价格更低，长期使用更经济。",
+          "AI_FEATURE_TITLE_3": "线路特性差异",
+          "AI_FEATURE_TEXT_3": "旗舰版含IPLC专线游戏加速，团队版提供VIP高带宽节点。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月，年付分别¥150、¥350、¥850。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "不同系统可选择对应客户端，导入订阅后即可使用，具体适配以客户端文档为准。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "完成套餐选择后，按客户端指引导入订阅链接即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，确定基础版、旗舰版或团队版。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端支持情况，准备导入配置。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "复制订阅链接到对应客户端，按文档完成导入与连接。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何导入订阅链接？",
+          "AI_FAQ_ANSWER_1": "打开所选客户端，找到订阅或配置导入入口，粘贴订阅链接并保存，客户端会自动获取节点信息。",
+          "AI_FAQ_QUESTION_2": "套餐可以升级或降级吗？",
+          "AI_FAQ_ANSWER_2": "通常支持在计费周期内调整套餐，具体规则以购买后的账户管理界面说明为准。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付¥150相当于省¥30，旗舰版¥350省¥70，团队版¥850省¥170。",
+          "AI_FAQ_QUESTION_4": "设备数量超出限制怎么办？",
+          "AI_FAQ_ANSWER_4": "如果同时在线设备数接近上限，可考虑升级到更高档位套餐，或减少同时连接的设备数量。",
+          "AI_FAQ_QUESTION_5": "支持哪些操作系统？",
+          "AI_FAQ_ANSWER_5": "常见桌面和移动系统均有对应客户端可选，具体兼容列表请参考客户端文档。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松加速",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选择锂云网络套餐，按步骤即可完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gejiuai.cn",
+    "host": "gejiuai.cn"
+  },
+  "file_hashes": {
+    "index.html": "dbeb5e393a0bfc4d741881b427a12c704d3ba77d73bf7e0116d542686485e2b8",
+    "sitemap.xml": "4fd49455b1d41f8793c652b7d527c4342ea01252261df985f7a0f18e17187074",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0ee150e940147968632b66e366e8388c6ef8e8d1f9b13f38eb44317d27dda9cd",
+    "robots.txt": "12457bc2816eb995b373639b1ed82e335d2edfdc0897493a91c591020b418844",
+    "1b21bce206bb90785b260cd6cac1a414.txt": "242db87b15a62c2e3dcb4d94d65fecda5c41ce53948d0356865281a04e0fbb55"
+  },
+  "revision": "5476eb1bde1ed4619c485130919e3b370f53eca61b7a6e5e049a8b3857822f1c"
+}
